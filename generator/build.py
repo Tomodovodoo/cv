@@ -67,7 +67,7 @@ def markdown(cv: dict) -> str:
             lines.append('')
     lines += ['## Recognition', '']
     lines += [f"- [{item['title']}]({item['url']})" if item.get('url') else f"- {item['title']}" for item in cv['recognition']]
-    lines += ['', '## Languages', '', cv['languages'], '']
+    lines += ['', '## Languages', '', cv['languages'], '', '## Toolstack', '', cv['toolstack'], '']
     return '\n'.join(lines)
 
 

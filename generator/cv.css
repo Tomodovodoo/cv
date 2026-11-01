@@ -39,7 +39,8 @@ a:focus-visible { outline: 2px solid #65aaf0; outline-offset: 3px; }
 .recognition li { padding-left: .1mm; margin: 0 0 2.1mm; }
 .recognition li::marker { font-size: 7.5pt; }
 .languages { top: 235.1mm; }
-.languages p { margin: 0; }
+.languages p, .toolstack p { margin: 0; }
+.toolstack { top: 263mm; }
 .main { position: relative; margin-left: var(--sidebar); padding: 8.5mm 7.7mm 12.7mm 8.2mm; height: 100%; display: flex; flex-direction: column; justify-content: space-between; gap: 4.8mm; }
 .header { padding-bottom: 5.3mm; position: relative; z-index: 0; }
 /* Soft cloud wash behind the name, echoing the sidebar blues and fading out before Profile. */

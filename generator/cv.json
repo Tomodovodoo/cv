@@ -3,7 +3,7 @@
   "role": "AI engineer",
   "specialism": "System and algorithm design, math and ML research",
   "location": "Groningen region, Netherlands",
-  "profile": "I work as an agentic engineer on full stack design, algorithms, and mathematical proofs and formalizations. At SoundImports I am the project owner of Acqui, our in-house purchasing and data analysis tool. Outside work, I co-authored a set theory preprint and orchestrated its full formalization in Lean. I like creating and solving competitive programming puzzles. Besides that, I play Magic: The Gathering and squash, go bouldering, and like hiking.",
+  "profile": "Hi, I'm Tom. My strength is complex problem solving, which I use to build full stack applications professionally. In my free time, I work on math and competitive programming, play squash, and play Magic: The Gathering. I enjoy and excel at working on multifaceted systems and problems. Throw me your hardest ones, I learn quickly.",
   "links": [
     {
       "label": "GitHub",
@@ -42,11 +42,23 @@
           "title": "AI engineer",
           "organization": "SoundImports",
           "organization_url": "https://www.soundimports.eu/en/",
-          "date": "Current",
+          "date": "March 2026 - Current",
           "bullets": [
             "Project owner of Acqui, SoundImports' in-house purchasing and data analysis tool.",
-            "Build the application end to end: algorithms, AWS hosting, data lake design, and UI/UX."
+            "System design of new tools in collaboration with my colleagues."
           ]
+        },
+        {
+          "title": "Support to Regional Project Leader",
+          "organization": "Teamspot",
+          "date": "Feb 2022 - Jul 2024",
+          "bullets": []
+        },
+        {
+          "title": "Moderator to Proctor",
+          "organization": "Chess.com",
+          "date": "Jan 2022 - Jun 2022",
+          "bullets": []
         }
       ]
     },
@@ -65,8 +77,8 @@
             "url": "https://arxiv.org/abs/2609.06856"
           },
           "bullets": [
-            "Co-authored our paper using initial AI-led proofs, rewriting and adding substantially to them.",
-            "Led the orchestration of a 300,000-line Lean proof over 5 days, repairing and auditing upstream papers and arguments along the way."
+            "Authored our paper in Set Theory using GPT-5.6, demonstrating AI's progress in this field.",
+            "Developed a 300,000-line Lean proof, finding minor errors in upstream papers."
           ]
         },
         {
@@ -74,23 +86,23 @@
           "url": "https://github.com/Tomodovodoo/firstproof",
           "date": "February 2026",
           "bullets": [
-            "Built a persistent pipeline for a Lean-verified solution in 3 days and 2,500 lines of Lean. Daniel Litt identified it as the only credible formalized solution he knew of."
+            "Orchestrated the only formalized solution, praised by Prof. Daniel Litt in this article."
           ],
           "bullet_urls": [
             "https://www.daniellitt.com/blog/2026/2/20/mathematics-in-the-library-of-babel/"
           ]
         },
         {
-          "title": "Open-source formalization",
-          "date": "2026",
+          "title": "Open-source formalizations",
+          "date": "October 2026 - Current",
           "bullets": [
             "Prill's problem on Daniel Litt's problem list: solved in all genera with GPT-5.6.",
-            "New Foundations: 17,174-line Lean proof that NF refutes the weak partition principle.",
-            "PrimeNumberTheoremAnd: merged Lean proofs built with Aristotle and AI agents."
+            "Reworked Elliot Glazer's proof that NF refutes the weak partition principle.",
+            "Contributed to PrimeNumberTheoremAnd with GPT-5.2 and Aristotle."
           ],
           "bullet_urls": [
             "https://www.problemsilike.com/14",
-            "https://github.com/Tomodovodoo/NF_neg_WPP",
+            "https://x.com/Tomodovodoo/status/2105964703809704045",
             "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pulls?q=is%3Apr+author%3ATomodovodoo+is%3Amerged"
           ]
         }
@@ -98,14 +110,14 @@
     },
     {
       "id": "engineering",
-      "title": "Algorithmic and systems engineering",
+      "title": "Personal and open source projects",
       "entries": [
         {
           "title": "HeXO",
           "url": "https://github.com/Tomodovodoo/HeXO",
           "date": "2026",
           "bullets": [
-            "Built and trained a self-play MCTS engine with custom GPU kernels written in Triton, and designed a novel graph-search scheduling algorithm for it."
+            "Designed a novel graph-search scheduling algorithm and trained an MCTS engine with custom GPU kernels written in Triton."
           ]
         },
         {
@@ -157,11 +169,11 @@
       "url": "https://www.chess.com/news/view/2021-chesscom-awards-winners#member"
     },
     {
-      "title": "Caltech Mathathon 2026, accepted participant",
+      "title": "Caltech Mathathon 2026 Participant",
       "url": "https://mathathonchallenge.com/"
     }
   ],
-  "languages": "Dutch, English",
+  "languages": "Dutch, English, Python, Lean",
   "portrait": {
     "source": "assets/portrait-original.png",
     "alt": "Profile photograph of Tom de Groot",
@@ -171,5 +183,6 @@
       166,
       201
     ]
-  }
+  },
+  "toolstack": "T3 Code"
 }

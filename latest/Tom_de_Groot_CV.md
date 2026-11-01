@@ -8,16 +8,26 @@ Groningen region, Netherlands
 
 ## Profile
 
-I work as an agentic engineer on full stack design, algorithms, and mathematical proofs and formalizations. At SoundImports I am the project owner of Acqui, our in-house purchasing and data analysis tool. Outside work, I co-authored a set theory preprint and orchestrated its full formalization in Lean. I like creating and solving competitive programming puzzles. Besides that, I play Magic: The Gathering and squash, go bouldering, and like hiking.
+Hi, I'm Tom. My strength is complex problem solving, which I use to build full stack applications professionally. In my free time, I work on math and competitive programming, play squash, and play Magic: The Gathering. I enjoy and excel at working on multifaceted systems and problems. Throw me your hardest ones, I learn quickly.
 
 ## Experience
 
 ### AI engineer | SoundImports
 
-Current
+March 2026 - Current
 
 - Project owner of Acqui, SoundImports' in-house purchasing and data analysis tool.
-- Build the application end to end: algorithms, AWS hosting, data lake design, and UI/UX.
+- System design of new tools in collaboration with my colleagues.
+
+### Support to Regional Project Leader | Teamspot
+
+Feb 2022 - Jul 2024
+
+
+### Moderator to Proctor | Chess.com
+
+Jan 2022 - Jun 2022
+
 
 ## Research and formalization
 
@@ -29,30 +39,30 @@ Tom de Groot and Wojciech Aleksander Wołoszyn
 
 [Preprint, arXiv:2609.06856](https://arxiv.org/abs/2609.06856)
 
-- Co-authored our paper using initial AI-led proofs, rewriting and adding substantially to them.
-- Led the orchestration of a 300,000-line Lean proof over 5 days, repairing and auditing upstream papers and arguments along the way.
+- Authored our paper in Set Theory using GPT-5.6, demonstrating AI's progress in this field.
+- Developed a 300,000-line Lean proof, finding minor errors in upstream papers.
 
 ### [First Proof, Problem 9](https://github.com/Tomodovodoo/firstproof)
 
 February 2026
 
-- [Built a persistent pipeline for a Lean-verified solution in 3 days and 2,500 lines of Lean. Daniel Litt identified it as the only credible formalized solution he knew of.](https://www.daniellitt.com/blog/2026/2/20/mathematics-in-the-library-of-babel/)
+- [Orchestrated the only formalized solution, praised by Prof. Daniel Litt in this article.](https://www.daniellitt.com/blog/2026/2/20/mathematics-in-the-library-of-babel/)
 
-### Open-source formalization
+### Open-source formalizations
 
-2026
+October 2026 - Current
 
 - [Prill's problem on Daniel Litt's problem list: solved in all genera with GPT-5.6.](https://www.problemsilike.com/14)
-- [New Foundations: 17,174-line Lean proof that NF refutes the weak partition principle.](https://github.com/Tomodovodoo/NF_neg_WPP)
-- [PrimeNumberTheoremAnd: merged Lean proofs built with Aristotle and AI agents.](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pulls?q=is%3Apr+author%3ATomodovodoo+is%3Amerged)
+- [Reworked Elliot Glazer's proof that NF refutes the weak partition principle.](https://x.com/Tomodovodoo/status/2105964703809704045)
+- [Contributed to PrimeNumberTheoremAnd with GPT-5.2 and Aristotle.](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/pulls?q=is%3Apr+author%3ATomodovodoo+is%3Amerged)
 
-## Algorithmic and systems engineering
+## Personal and open source projects
 
 ### [HeXO](https://github.com/Tomodovodoo/HeXO)
 
 2026
 
-- Built and trained a self-play MCTS engine with custom GPU kernels written in Triton, and designed a novel graph-search scheduling algorithm for it.
+- Designed a novel graph-search scheduling algorithm and trained an MCTS engine with custom GPU kernels written in Triton.
 
 ### [MoleculeResolver](https://github.com/MoleculeResolver/molecule-resolver/pull/36)
 
@@ -82,8 +92,12 @@ Thesis: Evaluating and Optimizing NMR Prediction with Graph Neural Networks
 
 - [Harmonic Rising Mathematician Award](https://www.harmonic.fun/news/mathematician-sponsorships/)
 - [Chess.com Member of the Year 2021](https://www.chess.com/news/view/2021-chesscom-awards-winners#member)
-- [Caltech Mathathon 2026, accepted participant](https://mathathonchallenge.com/)
+- [Caltech Mathathon 2026 Participant](https://mathathonchallenge.com/)
 
 ## Languages
 
-Dutch, English
+Dutch, English, Python, Lean
+
+## Toolstack
+
+T3 Code

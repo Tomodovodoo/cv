@@ -44,7 +44,7 @@
       </section>
       {% endfor %}
     </main>
-    <aside class="sidebar" aria-label="Public profiles, recognition and languages">
+    <aside class="sidebar" aria-label="Public profiles, recognition, languages and toolstack">
       <div class="sidebar-art" aria-hidden="true">{{ artwork | safe }}</div>
       <figure class="portrait">
         <img src="{{ portrait_data_uri }}" width="1280" height="1536" alt="{{ cv.portrait.alt }}">
@@ -68,6 +68,10 @@
       <section class="side-block languages" aria-labelledby="languages-heading">
         <h2 id="languages-heading">Languages</h2>
         <p>{{ cv.languages }}</p>
+      </section>
+      <section class="side-block toolstack" aria-labelledby="toolstack-heading">
+        <h2 id="toolstack-heading">Toolstack</h2>
+        <p>{{ cv.toolstack }}</p>
       </section>
     </aside>
   </article>
