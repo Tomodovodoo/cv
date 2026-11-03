@@ -1,6 +1,6 @@
 # Tom de Groot
 
-AI engineer | System and algorithm design, math and ML research
+Software Engineer | Scientific Research
 
 Groningen region, Netherlands
 
@@ -8,7 +8,7 @@ Groningen region, Netherlands
 
 ## Profile
 
-Hi, I'm Tom. My strength is complex problem solving, which I use to build full stack applications professionally. In my free time, I work on math and competitive programming, play squash, and play Magic: The Gathering. I enjoy and excel at working on multifaceted systems and problems. Throw me your hardest ones, I learn quickly.
+Hi, I'm Tom. My strengths are complex problem solving and scientific research. Professionally, I build full stack applications. In my free time, I work on math and competitive programming, play squash, and play Magic: The Gathering. I enjoy and excel at working on multifaceted systems and problems. Throw me your hardest ones. I learn quickly.
 
 ## Experience
 
