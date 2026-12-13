@@ -90,9 +90,9 @@ Thesis: Evaluating and Optimizing NMR Prediction with Graph Neural Networks
 
 ## Recognition
 
+- [Caltech Mathathon 2026 Winner](https://mathathonchallenge.com/)
 - [Harmonic Rising Mathematician Award](https://www.harmonic.fun/news/mathematician-sponsorships/)
 - [Chess.com Member of the Year 2021](https://www.chess.com/news/view/2021-chesscom-awards-winners#member)
-- [Caltech Mathathon 2026 Participant](https://mathathonchallenge.com/)
 
 ## Languages
 
